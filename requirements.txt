@@ -1,0 +1,2 @@
+# No external dependencies required for this console-based Todo application
+# Using only built-in Python libraries
